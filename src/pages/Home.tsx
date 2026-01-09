@@ -22,6 +22,7 @@ import {
   AlertCircle
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { callAIAgent } from '@/utils/aiAgent'
 
 // TypeScript interfaces based on ACTUAL test response structure
 interface Contact {
@@ -115,36 +116,20 @@ export default function Home() {
 
       setTimeout(() => setStatusText('Enriching contacts...'), 1500)
 
-      const result = await fetch('https://agent-prod.studio.lyzr.ai/v2/agent/chat/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          agent_id: AGENT_ID,
-          message: companyName.trim(),
-          user_id: 'user_' + Date.now(),
-          session_id: 'session_' + Date.now()
-        })
-      })
+      // Use aiAgent utility
+      const result = await callAIAgent(companyName.trim(), AGENT_ID)
 
       clearInterval(progressInterval)
 
-      if (!result.ok) {
-        throw new Error('Failed to fetch competitor data')
+      if (!result.success) {
+        throw new Error(result.error || 'Failed to fetch competitor data')
       }
 
-      const data = await result.json()
-
-      // Parse the response - handle both direct JSON and string responses
-      let parsedResponse: AgentResponse
-
-      if (typeof data.response === 'string') {
-        try {
-          parsedResponse = JSON.parse(data.response)
-        } catch {
-          throw new Error('Invalid response format from agent')
-        }
-      } else {
-        parsedResponse = data.response
+      // The aiAgent util already normalizes the response
+      const parsedResponse: AgentResponse = {
+        status: result.response.status,
+        result: result.response.result as AgentResult,
+        metadata: result.response.metadata
       }
 
       setResponse(parsedResponse)

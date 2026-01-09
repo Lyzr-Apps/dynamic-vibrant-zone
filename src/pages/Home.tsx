@@ -152,7 +152,7 @@ export default function Home() {
   }
 
   const downloadExcel = () => {
-    if (!response?.result) return
+    if (!response?.result?.competitors) return
 
     // Create CSV content with hierarchical structure
     const headers = [
@@ -305,7 +305,7 @@ export default function Home() {
                     <div>
                       <p className="text-sm text-slate-600 font-medium">Competitors Found</p>
                       <p className="text-3xl font-bold text-[#1a365d] mt-1">
-                        {response.result.summary_stats.total_competitors_found}
+                        {response.result.summary_stats?.total_competitors_found || 0}
                       </p>
                     </div>
                     <Building2 className="h-10 w-10 text-[#1a365d] opacity-20" />
@@ -319,7 +319,7 @@ export default function Home() {
                     <div>
                       <p className="text-sm text-slate-600 font-medium">Contacts Retrieved</p>
                       <p className="text-3xl font-bold text-[#38a169] mt-1">
-                        {response.result.summary_stats.total_contacts_retrieved}
+                        {response.result.summary_stats?.total_contacts_retrieved || 0}
                       </p>
                     </div>
                     <Users className="h-10 w-10 text-[#38a169] opacity-20" />
@@ -333,7 +333,7 @@ export default function Home() {
                     <div>
                       <p className="text-sm text-slate-600 font-medium">Avg Contacts/Company</p>
                       <p className="text-3xl font-bold text-slate-700 mt-1">
-                        {response.result.summary_stats.average_contacts_per_company.toFixed(1)}
+                        {(response.result.summary_stats?.average_contacts_per_company || 0).toFixed(1)}
                       </p>
                     </div>
                     <TrendingUp className="h-10 w-10 text-slate-700 opacity-20" />
@@ -347,7 +347,7 @@ export default function Home() {
                     <div>
                       <p className="text-sm text-slate-600 font-medium">Industries</p>
                       <div className="flex gap-1 mt-2 flex-wrap">
-                        {response.result.summary_stats.industries_covered.map((industry, i) => (
+                        {(response.result.summary_stats?.industries_covered || []).map((industry, i) => (
                           <Badge key={i} variant="secondary" className="text-xs">
                             {industry}
                           </Badge>
@@ -363,10 +363,10 @@ export default function Home() {
             <div className="mb-6 flex justify-between items-center">
               <div>
                 <h2 className="text-2xl font-bold text-slate-800">
-                  Competitor Analysis for {response.result.input_company}
+                  Competitor Analysis for {response.result.input_company || 'Target Company'}
                 </h2>
                 <p className="text-sm text-slate-600 mt-1">
-                  {response.result.competitors.length} companies with detailed intelligence
+                  {response.result.competitors?.length || 0} companies with detailed intelligence
                 </p>
               </div>
               <Button
@@ -380,7 +380,7 @@ export default function Home() {
             </div>
 
             {/* Workflow Summary Alert (if present) */}
-            {response.result.workflow_summary && (
+            {response.result?.workflow_summary && (
               <div className="mb-6">
                 <div className="flex items-start gap-3 bg-blue-50 border border-blue-200 rounded-lg p-4">
                   <CheckCircle className="h-5 w-5 text-blue-600 flex-shrink-0 mt-0.5" />
@@ -406,7 +406,7 @@ export default function Home() {
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {response.result.competitors.map((competitor, index) => (
+                    {(response.result.competitors || []).map((competitor, index) => (
                       <Collapsible
                         key={index}
                         open={expandedRows.has(index)}

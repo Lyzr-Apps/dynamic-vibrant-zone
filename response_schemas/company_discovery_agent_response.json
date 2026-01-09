@@ -1,0 +1,202 @@
+{
+  "agent_name": "Company Discovery Agent",
+  "agent_id": "69610575c57d451439d4bcc0",
+  "agent_purpose": "research",
+  "description": "Returns 10-15 similar companies with names, industries, descriptions, and similarity reasoning based on competitive intelligence research",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "input_company": "string",
+      "total_companies_found": "number",
+      "companies": [
+        {
+          "company_name": "string",
+          "industry": "string",
+          "description": "string",
+          "similarity_reason": "string"
+        }
+      ],
+      "search_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "input_company": "Stripe",
+      "total_companies_found": 12,
+      "companies": [
+        {
+          "company_name": "PayPal",
+          "industry": "Fintech",
+          "description": "PayPal is a global online payment system that allows users to make payments and money transfers securely over the internet. Founded in 1998, it offers services for individuals, businesses, and developers.",
+          "similarity_reason": "Like Stripe, PayPal provides online payment processing solutions for businesses and individuals."
+        },
+        {
+          "company_name": "Square",
+          "industry": "Fintech",
+          "description": "Square provides mobile payment solutions and point-of-sale systems, enabling merchants to accept card payments via various devices. Founded by Jack Dorsey in 2009, it also offers software for sales and inventory management.",
+          "similarity_reason": "Square's focus on payment processing and merchant services makes it a direct competitor to Stripe."
+        },
+        {
+          "company_name": "Adyen",
+          "industry": "Fintech",
+          "description": "Adyen is a global payment company that allows businesses to accept online, mobile, and point-of-sale payments. Founded in 2006, it focuses on providing a seamless payment experience worldwide.",
+          "similarity_reason": "Adyen offers similar modern payment processing solutions to online merchants like Stripe."
+        },
+        {
+          "company_name": "Braintree",
+          "industry": "Fintech",
+          "description": "Braintree, a PayPal service, offers payment systems for e-commerce and mobile apps, allowing businesses to manage transactions efficiently. Founded in 2007, it's known for its developer-friendly API.",
+          "similarity_reason": "Braintree is a direct Stripe competitor, catering to online businesses through robust payment solutions."
+        },
+        {
+          "company_name": "Authorize.Net",
+          "industry": "Fintech",
+          "description": "Authorize.Net is a long-established payment gateway that enables merchants to accept credit card and electronic check payments securely. It was founded in 1996 and is widely used by e-commerce platforms.",
+          "similarity_reason": "Like Stripe, Authorize.Net provides essential payment processing services for online businesses."
+        },
+        {
+          "company_name": "2Checkout (now Avangate)",
+          "industry": "Fintech",
+          "description": "2Checkout is a global payment platform that enables businesses to accept online payments from buyers worldwide. It provides commerce solutions for both digital and physical goods.",
+          "similarity_reason": "2Checkout offers services similar to Stripe, focusing on international e-commerce payment solutions."
+        },
+        {
+          "company_name": "Wise (formerly TransferWise)",
+          "industry": "Fintech",
+          "description": "Wise is a money transfer service that allows individuals and businesses to send money across borders with low fees and favorable exchange rates. Founded in 2011, it focuses on transparency in fees.",
+          "similarity_reason": "While primarily focused on money transfers, Wise competes in the fintech space alongside Stripe by offering payment solutions."
+        },
+        {
+          "company_name": "Revolut",
+          "industry": "Fintech",
+          "description": "Revolut is a digital banking app that offers payment processing, currency exchange, and a range of financial services. Founded in 2015, it targets tech-savvy consumers and businesses.",
+          "similarity_reason": "Revolut provides payment solutions that appeal to a similar demographic as Stripe's target audience."
+        },
+        {
+          "company_name": "Shopify Payments",
+          "industry": "E-commerce",
+          "description": "Shopify Payments allows merchants using the Shopify platform to accept payments directly through their online store without needing third-party payment gateways. Launched in 2013, it simplifies e-commerce transactions.",
+          "similarity_reason": "Shopify Payments focuses on simplifying merchant payment processes, much like Stripe's offerings for developers."
+        },
+        {
+          "company_name": "WePay",
+          "industry": "Fintech",
+          "description": "WePay provides payment processing for online platforms such as marketplaces and SaaS providers. Founded in 2008 and acquired by JPMorgan Chase, it offers tailored payment solutions.",
+          "similarity_reason": "WePay is targeted towards platforms and applications, similar to Stripe's developer-centric approach."
+        },
+        {
+          "company_name": "Zelle",
+          "industry": "Fintech",
+          "description": "Zelle is a digital payments network allowing users to send and receive money quickly between bank accounts in the U.S. It is offered by major banks since 2017, focusing on P2P transactions.",
+          "similarity_reason": "Zelle is positioned in the payments space, appealing to tech-savvy users similar to Stripe's audience."
+        },
+        {
+          "company_name": "Klarna",
+          "industry": "Fintech",
+          "description": "Klarna is a payment solutions provider that specializes in buy now, pay later services. Founded in 2005 in Sweden, it operates globally and focuses on simplifying consumer credit.",
+          "similarity_reason": "Klarna offers payment solutions that attract similar consumers as those using Stripe's services."
+        }
+      ],
+      "search_summary": "The competitive landscape for Stripe includes a mix of direct and adjacent competitors within the fintech and e-commerce industries. Companies like PayPal, Square, and Adyen provide similar online payment processing services, while others like Shopify Payments target e-commerce integration, highlighting a diverse market focused on digital transactions."
+    },
+    "metadata": {
+      "agent_name": "Company Discovery Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T13:43:27.281360",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "input_company": "Stripe",
+      "total_companies_found": 12,
+      "companies": [
+        {
+          "company_name": "PayPal",
+          "industry": "Fintech",
+          "description": "PayPal is a global online payment system that allows users to make payments and money transfers securely over the internet. Founded in 1998, it offers services for individuals, businesses, and developers.",
+          "similarity_reason": "Like Stripe, PayPal provides online payment processing solutions for businesses and individuals."
+        },
+        {
+          "company_name": "Square",
+          "industry": "Fintech",
+          "description": "Square provides mobile payment solutions and point-of-sale systems, enabling merchants to accept card payments via various devices. Founded by Jack Dorsey in 2009, it also offers software for sales and inventory management.",
+          "similarity_reason": "Square's focus on payment processing and merchant services makes it a direct competitor to Stripe."
+        },
+        {
+          "company_name": "Adyen",
+          "industry": "Fintech",
+          "description": "Adyen is a global payment company that allows businesses to accept online, mobile, and point-of-sale payments. Founded in 2006, it focuses on providing a seamless payment experience worldwide.",
+          "similarity_reason": "Adyen offers similar modern payment processing solutions to online merchants like Stripe."
+        },
+        {
+          "company_name": "Braintree",
+          "industry": "Fintech",
+          "description": "Braintree, a PayPal service, offers payment systems for e-commerce and mobile apps, allowing businesses to manage transactions efficiently. Founded in 2007, it's known for its developer-friendly API.",
+          "similarity_reason": "Braintree is a direct Stripe competitor, catering to online businesses through robust payment solutions."
+        },
+        {
+          "company_name": "Authorize.Net",
+          "industry": "Fintech",
+          "description": "Authorize.Net is a long-established payment gateway that enables merchants to accept credit card and electronic check payments securely. It was founded in 1996 and is widely used by e-commerce platforms.",
+          "similarity_reason": "Like Stripe, Authorize.Net provides essential payment processing services for online businesses."
+        },
+        {
+          "company_name": "2Checkout (now Avangate)",
+          "industry": "Fintech",
+          "description": "2Checkout is a global payment platform that enables businesses to accept online payments from buyers worldwide. It provides commerce solutions for both digital and physical goods.",
+          "similarity_reason": "2Checkout offers services similar to Stripe, focusing on international e-commerce payment solutions."
+        },
+        {
+          "company_name": "Wise (formerly TransferWise)",
+          "industry": "Fintech",
+          "description": "Wise is a money transfer service that allows individuals and businesses to send money across borders with low fees and favorable exchange rates. Founded in 2011, it focuses on transparency in fees.",
+          "similarity_reason": "While primarily focused on money transfers, Wise competes in the fintech space alongside Stripe by offering payment solutions."
+        },
+        {
+          "company_name": "Revolut",
+          "industry": "Fintech",
+          "description": "Revolut is a digital banking app that offers payment processing, currency exchange, and a range of financial services. Founded in 2015, it targets tech-savvy consumers and businesses.",
+          "similarity_reason": "Revolut provides payment solutions that appeal to a similar demographic as Stripe's target audience."
+        },
+        {
+          "company_name": "Shopify Payments",
+          "industry": "E-commerce",
+          "description": "Shopify Payments allows merchants using the Shopify platform to accept payments directly through their online store without needing third-party payment gateways. Launched in 2013, it simplifies e-commerce transactions.",
+          "similarity_reason": "Shopify Payments focuses on simplifying merchant payment processes, much like Stripe's offerings for developers."
+        },
+        {
+          "company_name": "WePay",
+          "industry": "Fintech",
+          "description": "WePay provides payment processing for online platforms such as marketplaces and SaaS providers. Founded in 2008 and acquired by JPMorgan Chase, it offers tailored payment solutions.",
+          "similarity_reason": "WePay is targeted towards platforms and applications, similar to Stripe's developer-centric approach."
+        },
+        {
+          "company_name": "Zelle",
+          "industry": "Fintech",
+          "description": "Zelle is a digital payments network allowing users to send and receive money quickly between bank accounts in the U.S. It is offered by major banks since 2017, focusing on P2P transactions.",
+          "similarity_reason": "Zelle is positioned in the payments space, appealing to tech-savvy users similar to Stripe's audience."
+        },
+        {
+          "company_name": "Klarna",
+          "industry": "Fintech",
+          "description": "Klarna is a payment solutions provider that specializes in buy now, pay later services. Founded in 2005 in Sweden, it operates globally and focuses on simplifying consumer credit.",
+          "similarity_reason": "Klarna offers payment solutions that attract similar consumers as those using Stripe's services."
+        }
+      ],
+      "search_summary": "The competitive landscape for Stripe includes a mix of direct and adjacent competitors within the fintech and e-commerce industries. Companies like PayPal, Square, and Adyen provide similar online payment processing services, while others like Shopify Payments target e-commerce integration, highlighting a diverse market focused on digital transactions."
+    },
+    "metadata": {
+      "agent_name": "Company Discovery Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

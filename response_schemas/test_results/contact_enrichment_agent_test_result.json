@@ -1,0 +1,23 @@
+{
+  "agent_name": "Contact Enrichment Agent",
+  "agent_id": "696105995e0239738a838bef",
+  "test_message": "Square",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-09T13:43:34.207308",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "total_companies_processed": "0",
+      "total_contacts_found": "0",
+      "companies_with_contacts": [],
+      "enrichment_summary": "No contacts could be enriched for 'Square' due to a technical issue with the Apollo API. No contact data was retrieved."
+    },
+    "metadata": {
+      "agent_name": "Contact Enrichment Agent",
+      "timestamp": "2023-11-29T13:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"total_companies_processed\": \"0\",\n    \"total_contacts_found\": \"0\",\n    \"companies_with_contacts\": [],\n    \"enrichment_summary\": \"No contacts could be enriched for 'Square' due to a technical issue with the Apollo API. No contact data was retrieved.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Contact Enrichment Agent\",\n    \"timestamp\": \"2023-11-29T13:00:00Z\"\n  }\n}"
+}

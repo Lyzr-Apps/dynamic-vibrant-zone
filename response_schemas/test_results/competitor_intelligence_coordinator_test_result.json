@@ -1,0 +1,128 @@
+{
+  "agent_name": "Competitor Intelligence Coordinator",
+  "agent_id": "696105bac57d451439d4bcdc",
+  "test_message": "Stripe",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-09T13:44:49.911734",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "input_company": "Stripe",
+      "summary_stats": {
+        "total_competitors_found": 12,
+        "total_contacts_retrieved": 0,
+        "average_contacts_per_company": 0,
+        "industries_covered": [
+          "Fintech"
+        ]
+      },
+      "competitors": [
+        {
+          "company_name": "PayPal",
+          "industry": "Fintech",
+          "description": "PayPal is a well-known online payment platform allowing businesses and customers to make payments securely over the internet. It offers services such as payment processing for online transactions and merchant accounts.",
+          "similarity_reason": "Similar focus on online payment processing and providing secure transactions for both consumers and businesses.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Square",
+          "industry": "Fintech",
+          "description": "Square provides a suite of tools for businesses to conduct transactions via an easy-to-use point of sale (POS) system. It also offers payment processing and financial services for small businesses.",
+          "similarity_reason": "Offers similar merchant services and payment processing solutions aimed at small and medium-sized businesses.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Adyen",
+          "industry": "Fintech",
+          "description": "Adyen is a global payment company that allows businesses to accept online, mobile, and point-of-sale payments. It offers a seamless integration for companies to manage payment processing across various channels.",
+          "similarity_reason": "Focuses on providing global payment solutions and processing transactions for large enterprises, akin to Stripe's services.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Braintree",
+          "industry": "Fintech",
+          "description": "Braintree, a PayPal service, specializes in mobile and web payment systems for e-commerce companies. It provides actionable insights and features for fast transaction processing.",
+          "similarity_reason": "Part of PayPal and offers similar seamless mobile and online payment processing solutions.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Authorize.Net",
+          "industry": "Fintech",
+          "description": "Authorize.Net offers payment processing solutions for both small and large businesses, providing tools to accept credit card and electronic check payments through their websites.",
+          "similarity_reason": "Provides similar services in payment processing and merchant services.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Marqeta",
+          "industry": "Fintech",
+          "description": "Marqeta is a card issuing and payment processing platform designed to help businesses create their own payment solutions. It gives companies the ability to control their payment cards and infrastructure.",
+          "similarity_reason": "Focuses on providing B2B infrastructure for payment solutions and card issuing, aligning well with Stripe's offerings.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "PayU",
+          "industry": "Fintech",
+          "description": "PayU is a leading payment service provider in emerging markets, enabling merchants to accept cash and electronic payments online. It focuses on simplifying payment processing for businesses.",
+          "similarity_reason": "Specializes in online transaction solutions similar to those offered by Stripe, particularly in emerging markets.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Dwolla",
+          "industry": "Fintech",
+          "description": "Dwolla offers a platform for businesses to accept ACH payments and fund transfers, aiming to streamline payment processes for companies and enhance their payment infrastructure.",
+          "similarity_reason": "Targets businesses with similar payment infrastructure solutions and ACH transfer capabilities.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Klarna",
+          "industry": "Fintech",
+          "description": "Klarna provides buy now, pay later financing solutions for consumers while offering merchants payment processing services. It's designed to enhance the shopping experience both online and in-store.",
+          "similarity_reason": "Offers alternative payment solutions while also providing merchant services, similar to Stripe's model.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "WePay",
+          "industry": "Fintech",
+          "description": "WePay, a JPMorgan Chase company, provides payment solutions focused on platform businesses such as marketplaces and software providers to handle payments effectively.",
+          "similarity_reason": "Similar focus on B2B payment solutions for platforms and marketplaces, akin to Stripe's target market.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Zelle",
+          "industry": "Fintech",
+          "description": "Zelle is a digital payment network that allows users to send and receive money directly between bank accounts. Its instant payment capabilities enhance peer-to-peer transaction efficiency.",
+          "similarity_reason": "While primarily focused on peer-to-peer payments, it also provides transaction solutions that align with Stripe's overall payment processing goals.",
+          "contact_count": 0,
+          "contacts": []
+        },
+        {
+          "company_name": "Revolut",
+          "industry": "Fintech",
+          "description": "Revolut offers banking services and a versatile payment platform with features for individuals and businesses, including international money transfers and exchange rate services.",
+          "similarity_reason": "Provides a financial services platform with integrated payment solutions for a diverse customer base similar to Stripe\u2019s offerings.",
+          "contact_count": 0,
+          "contacts": []
+        }
+      ],
+      "excel_export_notes": "Data is hierarchical: each company entry contains all company details and an embedded array of contact details. For Excel export, flatten each contact into a row with columns for all company fields (name, industry, description, similarity_reason) and all contact fields (name, title, email, phone, LinkedIn URL, location, seniority_level). If contacts are unavailable, leave contact columns blank and only fill in the company portion.",
+      "workflow_summary": "Company Discovery Agent successfully identified 12 close Stripe competitors in the fintech/payment processing sector with comprehensive company descriptions and industry tags. However, due to an internal error, the Contact Enrichment Agent could not retrieve any contact data from Apollo. The output currently contains only company-level competitor intelligence; contacts can be appended in future enrichment runs."
+    },
+    "metadata": {
+      "agent_name": "Competitor Intelligence Coordinator",
+      "timestamp": "2024-06-08T23:41:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"input_company\": \"Stripe\",\n    \"summary_stats\": {\n      \"total_competitors_found\": 12,\n      \"total_contacts_retrieved\": 0,\n      \"average_contacts_per_company\": 0,\n      \"industries_covered\": [\"Fintech\"]\n    },\n    \"competitors\": [\n      {\n        \"company_name\": \"PayPal\",\n        \"industry\": \"Fintech\",\n        \"description\": \"PayPal is a well-known online payment platform allowing businesses and customers to make payments securely over the internet. It offers services such as payment processing for online transactions and merchant accounts.\",\n        \"similarity_reason\": \"Similar focus on online payment processing and providing secure transactions for both consumers and businesses.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Square\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Square provides a suite of tools for businesses to conduct transactions via an easy-to-use point of sale (POS) system. It also offers payment processing and financial services for small businesses.\",\n        \"similarity_reason\": \"Offers similar merchant services and payment processing solutions aimed at small and medium-sized businesses.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Adyen\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Adyen is a global payment company that allows businesses to accept online, mobile, and point-of-sale payments. It offers a seamless integration for companies to manage payment processing across various channels.\",\n        \"similarity_reason\": \"Focuses on providing global payment solutions and processing transactions for large enterprises, akin to Stripe's services.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Braintree\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Braintree, a PayPal service, specializes in mobile and web payment systems for e-commerce companies. It provides actionable insights and features for fast transaction processing.\",\n        \"similarity_reason\": \"Part of PayPal and offers similar seamless mobile and online payment processing solutions.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Authorize.Net\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Authorize.Net offers payment processing solutions for both small and large businesses, providing tools to accept credit card and electronic check payments through their websites.\",\n        \"similarity_reason\": \"Provides similar services in payment processing and merchant services.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Marqeta\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Marqeta is a card issuing and payment processing platform designed to help businesses create their own payment solutions. It gives companies the ability to control their payment cards and infrastructure.\",\n        \"similarity_reason\": \"Focuses on providing B2B infrastructure for payment solutions and card issuing, aligning well with Stripe's offerings.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"PayU\",\n        \"industry\": \"Fintech\",\n        \"description\": \"PayU is a leading payment service provider in emerging markets, enabling merchants to accept cash and electronic payments online. It focuses on simplifying payment processing for businesses.\",\n        \"similarity_reason\": \"Specializes in online transaction solutions similar to those offered by Stripe, particularly in emerging markets.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Dwolla\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Dwolla offers a platform for businesses to accept ACH payments and fund transfers, aiming to streamline payment processes for companies and enhance their payment infrastructure.\",\n        \"similarity_reason\": \"Targets businesses with similar payment infrastructure solutions and ACH transfer capabilities.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Klarna\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Klarna provides buy now, pay later financing solutions for consumers while offering merchants payment processing services. It's designed to enhance the shopping experience both online and in-store.\",\n        \"similarity_reason\": \"Offers alternative payment solutions while also providing merchant services, similar to Stripe's model.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"WePay\",\n        \"industry\": \"Fintech\",\n        \"description\": \"WePay, a JPMorgan Chase company, provides payment solutions focused on platform businesses such as marketplaces and software providers to handle payments effectively.\",\n        \"similarity_reason\": \"Similar focus on B2B payment solutions for platforms and marketplaces, akin to Stripe's target market.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Zelle\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Zelle is a digital payment network that allows users to send and receive money directly between bank accounts. Its instant payment capabilities enhance peer-to-peer transaction efficiency.\",\n        \"similarity_reason\": \"While primarily focused on peer-to-peer payments, it also provides transaction solutions that align with Stripe's overall payment processing goals.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      },\n      {\n        \"company_name\": \"Revolut\",\n        \"industry\": \"Fintech\",\n        \"description\": \"Revolut offers banking services and a versatile payment platform with features for individuals and businesses, including international money transfers and exchange rate services.\",\n        \"similarity_reason\": \"Provides a financial services platform with integrated payment solutions for a diverse customer base similar to Stripe\u2019s offerings.\",\n        \"contact_count\": 0,\n        \"contacts\": []\n      }\n    ],\n    \"excel_export_notes\": \"Data is hierarchical: each company entry contains all company details and an embedded array of contact details. For Excel export, flatten each contact into a row with columns for all company fields (name, industry, description, similarity_reason) and all contact fields (name, title, email, phone, LinkedIn URL, location, seniority_level). If contacts are unavailable, leave contact columns blank and only fill in the company portion.\",\n    \"workflow_summary\": \"Company Discovery Agent successfully identified 12 close Stripe competitors in the fintech/payment processing sector with comprehensive company descriptions and industry tags. However, due to an internal error, the Contact Enrichment Agent could not retrieve any contact data from Apollo. The output currently contains only company-level competitor intelligence; contacts can be appended in future enrichment runs.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Competitor Intelligence Coordinator\",\n    \"timestamp\": \"2024-06-08T23:41:00Z\"\n  }\n}"
+}
